@@ -1,0 +1,17 @@
+npx create-next-app@latest agencia-automatica
+Nome do app: agencia-automatica
+
+Linguagem: TypeScript
+
+Eslint: Yes
+
+Tailwind: Yes
+
+App Router: Yes
+
+Import alias: @/*
+
+Isso vai gerar a base (package.json, next.config.js, src/app, etc).
+git init
+git add .
+git commit -m "chore: inicializa projeto Next.js"
